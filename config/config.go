@@ -31,6 +31,7 @@ func Load(path string) (*Config, error) {
 		return nil, err
 	}
 
+	// default
 	if cfg.Server.Port == 0 {
 		cfg.Server.Port = 8080
 	}

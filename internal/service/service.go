@@ -52,3 +52,5 @@ func (s *UserService) UpdateUser(id int, u models.User) (models.User, bool, erro
 func (s *UserService) DeleteUser(id int) (bool, error) {
 	return s.repo.Delete(id)
 }
+
+//1
