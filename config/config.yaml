@@ -1,0 +1,10 @@
+server:
+  port: 8080
+
+database:
+  host: localhost
+  port: 5432
+  user: postgres
+  password: 1234
+  name: CRUD_Test
+  sslmode: disable
